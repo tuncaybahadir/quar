@@ -1,6 +1,6 @@
 {
   "name": "tuncaybahadir/quar",
-  "description": "A simple QR Code generation tool for your projects with Laravel 10, 11, 12, 13 versions, php 8.2, 8.3, 8.4 and 8.5",
+  "description": "A simple QR Code generation tool for your projects with Laravel 10, 11, 12, 13 versions, php 8.2, 8.3, 8.4, 8.5 and 8.6",
   "keywords": [
     "quar",
     "qr",
@@ -15,7 +15,8 @@
     "php 8.2",
     "php 8.3",
     "php 8.4",
-    "php 8.5"
+    "php 8.5",
+    "php 8.6"
   ],
   "homepage": "https://github.com/tuncaybahadir/quar",
   "license": "MIT",
