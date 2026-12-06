@@ -2,6 +2,14 @@
 
 All notable changes to `quar` will be documented in this file
 
+## 1.10.0 - 2026-12-07
+
+### What's Changed
+
+* A pixelsPerModule() method has been added to the Generate class as an alternative to size(). The size is calculated when generate() is called, from the module count of the text, so the QR code is always displayed crisp regardless of the order of the margin(), errorCorrection(), encoding() and version() calls (PR #9 by @jezmck).
+* PHP 8.6 support has been added.
+* README file has been updated.
+
 ## 1.9.0 - 2026-10-24
 
 ### What's Changed
